@@ -293,7 +293,7 @@ h5 {
 }
 
 #projects .slick-dots {
-  bottom: 10px;
+  bottom: -10px;
 }
 
 /* Inactive dots */
@@ -511,11 +511,6 @@ footer span {
   font-weight: 600;
 }
 
-.featured-work-card {
-  height: auto;
-  min-height: 0;
-}
-
 .featured-work-card .project-content {
   width: 100%;
   margin: 0;
@@ -561,10 +556,29 @@ footer span {
   padding: 10px 20px;
   box-shadow: 0 0 8px 2px #1D252D;
   width: 85%;
+  height: 500px;
   position: relative;
-  animation: sections 1s;
-  animation-timing-function: ease-out;
+  animation: sections 1s ease-out;
   margin: 10px auto 40px;
+}
+
+.project-card .project-content {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+.project-card .project-content h2 {
+  font-size: clamp(1.3rem, 2vw, 2rem);
+}
+
+.project-card .project-content h3 {
+  font-size: clamp(1rem, 1.7vw, 1.5rem);
+}
+
+.project-card .project-content p,
+.project-card .project-content li {
+  font-size: clamp(0.85rem, 1.2vw, 1rem);
 }
 
 
@@ -842,6 +856,31 @@ footer span {
     font-size: .8em;
     margin: 2px;
 
+  }
+  .project-card {
+  height: calc(100dvh - 4rem - 80px);
+  margin: 10px auto 20px;
+  }
+
+  .project-card .project-content {
+    overflow-y: auto;
+  }
+
+  .project-card .project-content h2 {
+    font-size: clamp(1.1rem, 4vw, 1.4rem);
+  }
+
+  .project-card .project-content h3 {
+    font-size: clamp(0.95rem, 3.5vw, 1.2rem);
+  }
+
+  .project-card .project-content p,
+  .project-card .project-content li {
+    font-size: clamp(0.8rem, 3vw, 0.95rem);
+  }
+
+  #projects .slick-dots {
+  bottom: -20px;
   }
 
   .project-card {
