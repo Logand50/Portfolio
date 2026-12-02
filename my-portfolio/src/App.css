@@ -451,6 +451,8 @@ footer span {
   height: 100%;
   display: flex;
   flex-direction: column;
+  overflow: visible;
+
 }
 
 .credentials-grid {
@@ -460,6 +462,10 @@ footer span {
   gap: 20px;
   width: 100%;
   flex: 1;
+  min-height: 0;
+  padding-bottom: 20px;
+
+
 }
 
 .credential-item {
@@ -469,9 +475,8 @@ footer span {
   justify-content: center;
 
   min-width: 0;
-  height: 100%;
-  padding: clamp(15px, 2vw, 25px);
-
+  /* padding: clamp(15px, 2vw, 25px); */
+  padding: 12px;
   background-color: #F2F4F7;
   border-radius: 8px;
   box-shadow: 0 0 5px 1px #99A2AD;
@@ -479,8 +484,8 @@ footer span {
 }
 
 .credential-badge {
-  width: clamp(70px, 8vw, 120px);
-  height: clamp(70px, 8vw, 120px);
+  width: clamp(100px, 12vw, 160px);
+  height: clamp(100px, 12vw, 160px);
   object-fit: contain;
   margin-bottom: 15px;
 }
@@ -556,7 +561,7 @@ footer span {
   padding: 10px 20px;
   box-shadow: 0 0 8px 2px #1D252D;
   width: 85%;
-  height: 500px;
+  height: 600px;
   position: relative;
   animation: sections 1s ease-out;
   margin: 10px auto 40px;
@@ -857,13 +862,57 @@ footer span {
     margin: 2px;
 
   }
+
+  /* Credentials mobile layout */
+.credentials-grid {
+  grid-template-columns: 1fr;
+  grid-auto-rows: minmax(0, 1fr);  
+  gap: 20px;
+  padding-bottom: 20px;
+  min-height: 0;
+}
+
+.credential-item {
+  /* padding: 8px; */
+  min-width: 0;
+  min-height: 0;
+  height: auto;
+}
+
+.credential-badge {
+  width: clamp(55px, 10svh, 85px);
+  height: clamp(55px, 10svh, 85px);
+
+  margin-bottom: 5px;
+}
+
+.credential-details h3 {
+  font-size: clamp(0.65rem, 2.5vw, 0.85rem);
+  line-height: 1.2;
+}
+
+.credential-details p {
+  font-size: clamp(0.65rem, 2vw, 0.8rem);
+  margin: 5px 0;
+}
+
+.credential-details a {
+  font-size: 0.75rem;
+  margin-top: 5px;
+}
   .project-card {
-  height: calc(100dvh - 4rem - 80px);
+  height: calc(100svh - 4rem - 80px);
   margin: 10px auto 20px;
   }
 
   .project-card .project-content {
     overflow-y: auto;
+  }
+
+  .credentials-card .project-content {
+  overflow-y: hidden;
+  min-height: 0;
+
   }
 
   .project-card .project-content h2 {
