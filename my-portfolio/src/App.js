@@ -87,8 +87,8 @@ const Employment = () => (
       </div>
       </div>
 
-      <span className="superiorTimeline">
-        <div className="superiorPosition">
+      <div className="employmentTimeline superiorTimeline">
+      <div className="employmentPosition">
           <h4>Application Engineer I</h4>
           <h5>March 2026 - Present</h5>
           <p>
@@ -119,7 +119,7 @@ const Employment = () => (
             </li>
           </ul>
         </div>
-        <div className="superiorPosition">
+        <div className="employmentPosition">
           <h4>Business Analyst</h4>
           <h5>November 2024 - March 2026</h5>
           <p>During my time as a Business Analyst at Superior, I supported enterprise applications and data initiatives across the business, with a focus on ERP administration, reporting, integrations, automation, and process improvement. 
@@ -151,7 +151,7 @@ const Employment = () => (
             </li>
           </ul>
         </div>
-      </span>
+      </div>
     </section>
     <section id="employmentSection">
 
@@ -166,7 +166,8 @@ const Employment = () => (
         <h3 class="company details">Columbus, Ohio, United States</h3>
       </div>
       </div>
-      <span>
+    <div className="employmentTimeline">
+      <div className="employmentPosition">
         <h4>Data Analyst</h4>
         <h5>January 2023 - November 2024</h5>
         <p>As a Data Analyst on the End User Services (E2E) team, I managed incident and request ticket data to improve service for employees,
@@ -185,7 +186,8 @@ const Employment = () => (
             Analyzed ticket data to identify trends, provide insights, and collaborate with global teams to improve processes and communication
           </li>
         </ul>
-      </span>
+      </div>
+    </div>
       <div id="resume">
         <h2 className="resume-title">Full Resume</h2>
 

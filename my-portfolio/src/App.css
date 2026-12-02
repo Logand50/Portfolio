@@ -696,7 +696,7 @@ footer span {
   animation-delay: .75s;
   animation-timing-function: ease-in-out;
 }
-#employmentSectionTop .superiorTimeline {
+/* #employmentSectionTop .superiorTimeline {
   position: relative;
   display: block;
   padding-left: 25px;
@@ -734,6 +734,53 @@ footer span {
   width: 2px;
   background: #4688D2;
   z-index: 1;
+} */
+
+/* Shared employment timeline */
+.employmentTimeline {
+  position: relative;
+  display: block;
+  padding-left: 25px;
+}
+
+.employmentPosition {
+  position: relative;
+  margin-bottom: 30px;
+}
+
+/* Solid blue dot for every position */
+.employmentPosition::before {
+  content: "";
+  position: absolute;
+  left: -30px;
+  top: 2px;
+  width: 10px;
+  height: 10px;
+  background-color: #4688D2;
+  border-radius: 50%;
+  z-index: 2;
+}
+
+/* Highlight current Superior position */
+.superiorTimeline .employmentPosition:first-child::before {
+  box-shadow: 0 0 0 4px rgba(70, 136, 210, 0.20);
+}
+
+/* Connecting line between Superior positions only */
+.superiorTimeline .employmentPosition:first-child::after {
+  content: "";
+  position: absolute;
+  left: -26px;
+  top: 7px;
+  height: calc(100% + 30px);
+  width: 2px;
+  background-color: #4688D2;
+  z-index: 1;
+}
+
+/* Remove unnecessary spacing after the last position */
+.employmentPosition:last-child {
+  margin-bottom: 0;
 }
 
 
