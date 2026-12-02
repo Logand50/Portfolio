@@ -696,45 +696,7 @@ footer span {
   animation-delay: .75s;
   animation-timing-function: ease-in-out;
 }
-/* #employmentSectionTop .superiorTimeline {
-  position: relative;
-  display: block;
-  padding-left: 25px;
-}
 
-#employmentSectionTop .superiorPosition {
-  position: relative;
-  margin-bottom: 30px;
-}
-
-
-#employmentSectionTop .superiorPosition::before {
-  content: "";
-  position: absolute;
-  left: -30px;
-  top: 2px;
-  width: 10px;
-  height: 10px;
-  background-color: #4688D2;
-  border-radius: 50%;
-  z-index: 2;
-}
-
-#employmentSectionTop .superiorPosition:first-child::before {
-  background-color: #4688D2;
-  box-shadow: 0 0 0 4px rgba(70, 136, 210, 0.20);
-}
-
-#employmentSectionTop .superiorPosition:first-child::after {
-  content: "";
-  position: absolute;
-  left: -26px;
-  top: 7px;
-  height: calc(100% + 30px);
-  width: 2px;
-  background: #4688D2;
-  z-index: 1;
-} */
 
 /* Shared employment timeline */
 .employmentTimeline {
