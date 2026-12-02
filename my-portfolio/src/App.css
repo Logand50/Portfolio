@@ -116,8 +116,12 @@ body {
   border-radius: 50%;
   color: #4688D2;
   font-size: 2rem;
+  transition: color 0.5s ease-in-out;
 }
 
+.stackIcon:hover {
+  color: #000000;
+}
 
 .navbar {
   text-align: center;
