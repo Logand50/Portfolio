@@ -405,11 +405,7 @@ footer span {
 .navbar-nav .nav-link:hover {
   color: #4688D2;
 }
-.credentials-card {
-  height: auto;
-  min-height: 600px;
-  box-sizing: border-box;
-}
+
 
 .credentials-card .project-content {
   height: 100%;
@@ -478,7 +474,7 @@ footer span {
 
 .featured-work-card {
   height: auto;
-  min-height: 600px;
+  min-height: 0;
   box-sizing: border-box;
 }
 
@@ -843,11 +839,6 @@ footer span {
 
   #contact p {
     font-size: .85em;
-  }
-
-  .credentials-card {
-    height: auto;
-    min-height: 600px;
   }
 
   .navbar-nav .nav-link,
