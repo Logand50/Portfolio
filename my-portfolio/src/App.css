@@ -247,6 +247,15 @@ body {
   margin: 5px 0;
 }
 
+#employment .companyInfo .company {
+  font-size: 1.5rem;
+}
+
+#employment .companyInfo .details {
+  font-size: 0.9rem;
+}
+
+
 #tsgLogo,
 #msLogo {
   width: 90px;
@@ -264,7 +273,7 @@ body {
 #employment {
   border-radius: 5px;
   box-shadow: 0 0 8px 2px #1D252D;
-  padding: 20px;
+  padding: 10px 20px;
   width: 85%;
   background-color: #D1D6DD;
   margin: auto;
