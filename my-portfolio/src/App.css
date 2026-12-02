@@ -811,8 +811,9 @@ footer span {
 
   }
 
-  .featured-work-card {
+  .project-card {
     min-height: 0;
+    box-sizing: border-box;
   }
 
 
