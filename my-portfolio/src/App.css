@@ -204,7 +204,7 @@ body {
   background-color: #D1D6DD;
   width: 85%;
   margin: 40px auto;
-  padding: 20px;
+  padding: 10px 20px;
   box-shadow: 0 0 8px 2px #121212;
   border-radius: 5px;
   position: relative;
@@ -342,7 +342,7 @@ h5 {
 #skills {
   border-radius: 5px;
   box-shadow: 0 0 8px 2px #1D252D;
-  padding: 20px;
+  padding: 10px 20px;
   width: 85%;
   background-color: #D1D6DD;
   margin: auto;
@@ -374,7 +374,7 @@ h5 {
 }
 
 #contact {
-  padding: 80px 20px;
+  padding: 10px 20px;
   background-color: #4688D2;
   color: black;
   margin-top: 56px;
@@ -408,9 +408,6 @@ footer {
   padding: 20px 0;
   box-shadow: 0 0 4px 2px #1D252D;
   font-weight: 500;
-
-
-  /* height: 4rem; */
 }
 
 footer span {
@@ -526,7 +523,6 @@ footer span {
   max-width: 900px;
   margin: 0 auto;
   text-align: left;
-  padding: 20px 45px;
 }
 
 .featured-work-card .project-content h2,
@@ -566,7 +562,7 @@ footer span {
 
   background-color: #D1D6DD;
   border-radius: 5px;
-  padding: 20px;
+  padding: 10px 20px;
   box-shadow: 0 0 8px 2px #1D252D;
   width: 85%;
   margin: auto;
