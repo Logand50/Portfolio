@@ -377,7 +377,6 @@ h5 {
   padding: 10px 20px;
   background-color: #4688D2;
   color: black;
-  margin-top: 56px;
   width: 85%;
   border-radius: 5px 5px 0 0;
   box-shadow: 0 0 6px 3px #1D252D;
@@ -461,7 +460,6 @@ footer span {
   gap: 20px;
   width: 100%;
   flex: 1;
-  box-sizing: border-box;
 }
 
 .credential-item {
@@ -516,12 +514,11 @@ footer span {
 .featured-work-card {
   height: auto;
   min-height: 0;
-  box-sizing: border-box;
 }
 
 .featured-work-card .project-content {
-  max-width: 900px;
-  margin: 0 auto;
+  width: 100%;
+  margin: 0;
   text-align: left;
 }
 
@@ -559,22 +556,18 @@ footer span {
 }
 
 .project-card {
-
   background-color: #D1D6DD;
   border-radius: 5px;
   padding: 10px 20px;
   box-shadow: 0 0 8px 2px #1D252D;
   width: 85%;
-  margin: auto;
   position: relative;
   animation: sections 1s;
   animation-timing-function: ease-out;
-  margin-bottom: 40px;
-  margin-top: 10px;
-
-
-
+  margin: 10px auto 40px;
 }
+
+
 
 #projects {
   margin-bottom: 40px;
@@ -861,7 +854,7 @@ footer span {
 
   }
 
-    .featured-work-card {
+  .featured-work-card {
     min-height: 0;
   }
 
