@@ -223,6 +223,44 @@ body {
   text-align: center;
 }
 
+.companyHeader {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.companyHeader a {
+  flex-shrink: 0;
+}
+
+.companyInfo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+}
+
+#employment .companyInfo h3 {
+  position: static;
+  line-height: 1.3;
+  margin: 5px 0;
+}
+
+#tsgLogo,
+#msLogo {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  border-radius: 5px;
+  position: static;
+}
+
+#employment span {
+  position: static;
+}
+
+
 #employment {
   border-radius: 5px;
   box-shadow: 0 0 8px 2px #1D252D;
@@ -250,8 +288,8 @@ body {
 
 #employment h3 {
   line-height: .5;
-  position: relative;
-  top: -70px;
+  /* margin: 15px; */
+  /* margin-bottom: 15px; */
 }
 
 #employment h4,
@@ -265,7 +303,6 @@ h5 {
 
 #employment span {
   position: relative;
-  top: -55px;
 }
 
 #projects .slick-dots {
@@ -280,14 +317,12 @@ h5 {
   width: 90px;
   border-radius: 5px;
   position: relative;
-  top: -70px;
 }
 
 #tsgLogo {
   width: 90px;
   border-radius: 5px;
   position: relative;
-  top: -70px;
 }
 
 #employment p {
@@ -793,9 +828,9 @@ footer span {
 }
 
 @media screen and (max-width: 1250px) {
-  #employment h2 {
-    text-align: right;
-    font-size: 1.25rem;
+  #employment h2.title {
+    /* text-align: right; */
+    /* font-size: 1.25rem; */
 
   }
 

@@ -73,12 +73,20 @@ const Employment = () => (
   <section id="employment">
 
     <h2 class="title employment">Employment History</h2>
+
     <section id="employmentSectionTop">
-      <a target='_blank' href="https://superiorgroup.net/">
-        <img id="tsgLogo" src="/superiorGroupLogo.png"></img>
-      </a>
-      <h3 class="company">The Superior Group</h3>
-      <h3 class="company details">Columbus, Ohio, United States</h3>
+
+      <div className="companyHeader">
+
+        <a target='_blank' href="https://superiorgroup.net/">
+          <img id="tsgLogo" src="/superiorGroupLogo.png"></img>
+        </a>
+      <div className="companyInfo">
+        <h3 class="company">The Superior Group</h3>
+        <h3 class="company details">Columbus, Ohio, United States</h3>
+      </div>
+      </div>
+
       <span className="superiorTimeline">
         <div className="superiorPosition">
           <h4>Application Engineer I</h4>
@@ -146,11 +154,18 @@ const Employment = () => (
       </span>
     </section>
     <section id="employmentSection">
-      <a target='_blank' href="https://www.morganstanley.com">
-        <img id="msLogo" src="/morgan_stanley_logo.jpg"></img>
-      </a>
-      <h3 class="company">Morgan Stanley</h3>
-      <h3 class="company details">Columbus, Ohio, United States</h3>
+
+      <div className="companyHeader">
+
+        <a target='_blank' href="https://www.morganstanley.com">
+          <img id="msLogo" src="/morgan_stanley_logo.jpg"></img>
+        </a>
+
+      <div className="companyInfo">
+        <h3 class="company">Morgan Stanley</h3>
+        <h3 class="company details">Columbus, Ohio, United States</h3>
+      </div>
+      </div>
       <span>
         <h4>Data Analyst</h4>
         <h5>January 2023 - November 2024</h5>
