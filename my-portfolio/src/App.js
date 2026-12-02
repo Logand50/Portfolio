@@ -566,9 +566,9 @@ const Contact = () => (
   <section id="contact">
     <div className="contact-icons">
       <h2>Contact</h2>
-      <p><span class="contact-header">Email:</span><a id="contact-git" href="mailto:logandye50@gmail.com">logandye50@gmail.com</a></p>
-      <p><span class="contact-header">Linkedin:</span><a target='_blank' id='contact-linkedin' href='https://www.linkedin.com/in/logan-dye-8b2b24256/'>https://www.linkedin.com/in/logan-dye-8b2b24256/</a></p>
-      <p><span class="contact-header">GitHub:</span><a target='_blank' id='contact-git' href='https://github.com/Logand50'>https://github.com/Logand50</a></p>
+      <p><span class="contact-header">Email: </span><a id="contact-git" href="mailto:logandye50@gmail.com">logandye50@gmail.com</a></p>
+      <p><span class="contact-header">Linkedin: </span><a target='_blank' id='contact-linkedin' href='https://www.linkedin.com/in/logan-dye-8b2b24256/'>https://www.linkedin.com/in/logan-dye-8b2b24256/</a></p>
+      <p><span class="contact-header">GitHub: </span><a target='_blank' id='contact-git' href='https://github.com/Logand50'>https://github.com/Logand50</a></p>
       <div className="icon-container">
         <a href="https://www.linkedin.com/in/logan-dye-8b2b24256/" target="_blank" rel="noopener noreferrer">
           <FontAwesomeIcon icon={faLinkedin} />
