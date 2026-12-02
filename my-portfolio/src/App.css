@@ -162,7 +162,7 @@ body {
 #home {
   background-color: #4688D2;
   color: black;
-  padding: 60px 20px;
+  padding: 60px 20px 10px 20px;
   text-align: center;
   margin: auto;
   border-radius: 5px;
@@ -385,6 +385,7 @@ footer {
   padding: 20px 0;
   box-shadow: 0 0 4px 2px #1D252D;
   font-weight: 500;
+  position: relative;
 }
 
 footer span {
