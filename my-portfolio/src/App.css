@@ -478,16 +478,21 @@ footer span {
   /* padding: clamp(15px, 2vw, 25px); */
   padding: 12px;
   background-color: #F2F4F7;
-  border-radius: 8px;
-  box-shadow: 0 0 5px 1px #99A2AD;
+  border-radius: 6px;
+  border: 1px solid #D1D6DD;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.06);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+
   box-sizing: border-box;
 }
 
+
+
 .credential-badge {
-  width: clamp(100px, 12vw, 160px);
-  height: clamp(100px, 12vw, 160px);
+  width: clamp(140px, 16vw, 200px);
+  height: clamp(140px, 16vw, 200px);
   object-fit: contain;
-  margin-bottom: 15px;
+  
 }
 
 .credential-details {
@@ -594,10 +599,6 @@ footer span {
 
 
 
-.project-card img {
-  border: 1px solid #1D252D;
-  border-radius: 5px;
-}
 
 
 
@@ -880,10 +881,8 @@ footer span {
 }
 
 .credential-badge {
-  width: clamp(55px, 10svh, 85px);
-  height: clamp(55px, 10svh, 85px);
-
-  margin-bottom: 5px;
+  width: clamp(80px, 13svh, 150px);
+  height: clamp(80px, 13svh, 150px);
 }
 
 .credential-details h3 {

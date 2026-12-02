@@ -409,7 +409,7 @@ const credentials = [
     issuer: "Columbus State Community College",
     name: "Associate of Applied Science",
     exam: "Software Development",
-    imageSrc: "/CSCC-logo.jpg",
+    imageSrc: "/CSCC-logo.png",
     credentialLink: "https://explore.cscc.edu/programs/CSCI.SOFTDV.AAS/computer-science-software-developer-aas"
   }
 ];
